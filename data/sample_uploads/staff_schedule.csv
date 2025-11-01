@@ -1,0 +1,4 @@
+Staff_ID,Name,Role,Shift_Date,Shift_Hours,Overtime,Department,Notes
+S001,Nurse Amy,Nurse,2025-10-30,8,No,Nursing,
+S002,Chef Luis,Dietitian,2025-10-30,8,No,Dietary,
+S003,John M.,Housekeeper,2025-10-30,6,No,Housekeeping,

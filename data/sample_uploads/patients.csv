@@ -1,0 +1,5 @@
+Resident_ID,Full_Name,Room_No,Admission_Date,Diet_Type,Allergies,Physician,Status
+R001,Mary Lewis,101,2025-01-12,Low Sodium,None,Dr. Kim,Active
+R002,Jorge Torres,102,2024-11-03,Diabetic,Peanuts,Dr. Patel,Active
+R003,Ellen Cruz,103,2025-03-20,Regular,None,Dr. Kim,Active
+R004,Peter Sullivan,104,2024-09-15,Heart Healthy,Shellfish,Dr. Lee,Active

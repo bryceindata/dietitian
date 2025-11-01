@@ -1,0 +1,5 @@
+Resident_ID,Meal_Date,Meal_Type,Menu_Item,Calories,Sodium_mg,Compliance_Status,Cost_per_Item,Comments,Protein_g,Fiber_g
+R001,2025-10-30,Breakfast,Oatmeal,350,300,Yes,0.75,,22.5,4.0
+R002,2025-10-30,Breakfast,Eggs,400,600,No,0.9,High sodium,25.0,3.5
+R003,2025-10-30,Lunch,Chicken Salad,600,800,Yes,2.5,,30.0,5.0
+R004,2025-10-30,Dinner,Grilled Fish,550,420,Yes,3.0,,28.0,4.2

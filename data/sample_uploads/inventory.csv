@@ -1,0 +1,4 @@
+Item_Name,Category,Unit,Current_Stock,Reorder_Level,Cost_per_Unit,Supplier,Last_Received_Date
+Milk,Food,Gallons,10,15,3.5,DairyCo,2025-10-25
+Eggs,Food,Dozen,5,10,2.1,FarmFresh,2025-10-28
+Cleaning Wipes,Supplies,Boxes,20,5,6.0,CleanSupply,2025-10-20

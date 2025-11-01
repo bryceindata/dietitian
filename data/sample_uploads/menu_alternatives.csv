@@ -1,0 +1,3 @@
+Menu_Item,Category,Calories,Sodium_mg,Cost_per_Serving,Alternative_Item,Alt_Calories,Alt_Sodium_mg,Alt_Cost_per_Serving,Rationale,Alt_Protein_g,Alt_Fiber_g,Changeover_Cost
+Eggs,Breakfast,400,600,0.9,Scrambled Egg Whites,250,200,0.8,"Lower sodium and calories, small cost savings",21.0,4.5,15.0
+Grilled Fish,Dinner,550,420,3.0,Baked Tilapia,500,350,2.4,"Lower cost, retains protein quality",27.0,5.0,15.0
